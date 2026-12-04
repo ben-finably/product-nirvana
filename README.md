@@ -8,6 +8,7 @@ Product practice presentations by [finably.ca](https://finably.ca), published wi
 | Series 01 — Your product practice may need an overhaul | https://ben-finably.github.io/product-nirvana/series-01/ |
 | Series 02 — 10X Agile (long version) | https://ben-finably.github.io/product-nirvana/series-02/ |
 | Series 03 — 10X Agile — Introduction (short version) | https://ben-finably.github.io/product-nirvana/series-03/ |
+| ↳ Spanish variation — Introducción (ES) | https://ben-finably.github.io/product-nirvana/series-03/es/ |
 
 ## Structure
 

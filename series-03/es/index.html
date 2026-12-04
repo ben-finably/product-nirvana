@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>10X Agile — Introducción (ES) — finably.ca</title>
+<meta name="description" content="10X Agile: a product development method for teams building with AI. Series 03 by finably.ca">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@500;600&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 100%; height: 100%; background: #06060A; overflow: hidden; font-family: 'Raleway', sans-serif; }
+#stage { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; touch-action: pan-y; cursor: default; }
+#frame { position: relative; aspect-ratio: 16 / 9; width: min(100vw, calc(100vh * 16 / 9)); }
+#frame img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; transition: opacity .35s ease; user-select: none; -webkit-user-drag: none; }
+#progress { position: fixed; left: 0; bottom: 0; height: 3px; background: linear-gradient(90deg, #BA00FF, #FFB23F); transition: width .5s cubic-bezier(.2,.8,.2,1); }
+#bar { position: fixed; bottom: 12px; left: 50%; transform: translateX(-50%); display: flex; gap: 18px; align-items: center; color: rgba(255,255,255,.32); font: 500 11px/1 'Raleway', sans-serif; letter-spacing: .12em; white-space: nowrap; transition: opacity .8s; }
+#bar a { color: rgba(255,255,255,.55); text-decoration: none; pointer-events: auto; }
+#bar a:hover { color: #FFB23F; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+</style>
+</head>
+<body>
+<div id="stage" role="region" aria-label="10X Agile — Introduction presentation">
+  <div id="frame"><img id="a" alt=""><img id="b" alt="" style="opacity:0"></div>
+</div>
+<div id="progress"></div>
+<div id="bar"><a href="../../">← TODAS LAS SERIES</a><a href="../">ENGLISH</a><span id="count"></span><span>← → NAVEGAR · F PANTALLA COMPLETA · R REINICIAR</span></div>
+<p class="sr" aria-live="polite" id="live"></p>
+<script>
+/* finably.ca — Series 03 — 10X Agile — Introduction.
+   Spanish variation. Master: masters/series-03/10X-Agile-Introduction-ES.pptx. Slides are exact renders of the master — do not restyle. */
+const N = 62;
+const ALT = ["Serie 02  ·  Para el liderazgo de producto — 10X Agile — Un método de desarrollo de producto para equipos IA nativos", "Cómo está organizada esta presentación — Tres partes: de lo que cambió a por qué funciona — 01", "01 — Parte 01 — Qué ha cambiado", "La nueva realidad — Construir software se volvió barato. — Decidir qué construir no.", "La nueva realidad — Ingeniería cambió. La planificación del sprint siguió igual. — PM: “Lo dividí en tres historias para el sprint.”", "La nueva realidad — Espera construir un flujo de trabajo completo en una sola tarde. — Su primera pregunta: “¿Me puedes enviar el PRD?”", "Qué cambió — Una versión funcional ahora toma horas, no semanas — Prototipo", "El orden de los eventos se invirtió — Un cliente puede probarlo antes de que quienes aprueban encuentren una hora para reunirse — ANTES", "Por qué Agile se construyó así — Los sprints se diseñaron para proteger el escaso tiempo de desarrollo — Cuando una experiencia de cliente de principio a fin tomaba semanas en construirse, dividir las funcionalidades en ", "El hábito que permanece — Con IA, los desarrolladores pueden terminar más elementos del backlog en un sprint. El equipo puede decidir qué construir después en cuanto esté listo. — Producto", "El nuevo cuello de botella — Acelera un paso y el cuello de botella se mueve a cada paso que no cambió. — Una construcción de cuatro horas que espera dos semanas una aprobación sigue siendo una funcionalidad de dos seman", "Lo que dice la evidencia — Agregar IA al proceso anterior no multiplica por diez — 71%", "El cambio de fondo — Cuando un desarrollador puede construir varias historias en una sola sesión, el equipo necesita llevar toda la intención de producto a la ejecución. — ‹›", "Lo que ella realmente necesitaba — El PRD volvió, como un Paquete de Contexto — TRES GRUPOS, UN PUNTO DE ENTRADA", "Una consecuencia concreta — Las opciones llegan en minutos. Sin contexto, se acumulan en el escritorio del PM. — Opción A", "Dónde se estanca el trabajo — Señales de que estás atascado y lo que hace el método — Dónde se estanca el trabajo  Señales de que estás atascado aquí  Lo que hace el método al respecto", "Encuentra tu restricción — Cada equipo debe descubrir cuál de los cuatro lo limita más — El método divide el tiempo que va de una pregunta a su decisión en segmentos (Hypothesis-to-Decision Time), para que cada POD vea d", "02 — Parte 02 — El modelo operativo", "La respuesta, en un párrafo — Cuando la implementación se acelera, la dirección y las decisiones deben seguir el ritmo — Un Paquete de Contexto", "Para quién es — Equipos de producto cuya velocidad de implementación ha cambiado con la IA — El método central", "Las ideas centrales — Cinco ideas sostienen el método — 01", "Cómo funcionan juntos — El paquete lleva lo decidido; el responsable decide lo que nadie pudo — El Paquete de Contexto", "En la práctica — Dos tipos de pregunta: cada una va a su responsable — El agente lo marca", "El modelo de un vistazo — Cuatro capas, tres flujos de valor, cuatro tipos de compromiso: la evidencia regresa a través de todos — CAPA", "Tres flujos de valor — Cada apuesta declara quién recibe el valor — Transformación interna", "Cuatro tipos de compromiso — Todo lo que se construye en producción es un compromiso, y primero declara su tipo — Aprendizaje", "El ciclo — Del financiamiento a una decisión, en un solo ciclo — Financiar", "Principios — Once principios: la prueba para cada práctica — Eliminar la espera, no el criterio", "Roles · El POD — Los equipos se reorganizan en torno a gobernar el resultado de la IA, no a producir código — Delivery Lead", "Roles · Compartidos y de liderazgo — Los roles compartidos sirven a varios POD; los líderes son dueños de los resultados — DUEÑOS DE LOS RESULTADOS", "Quién es dueño de la intención, el contexto y las decisiones — Tres responsabilidades sostienen el método: cada una recae en un rol existente — Intención de producto", "Cómo cambia el trabajo de cada rol — Para qué se contrata a cada rol ahora — ROL", "Tipos de compromiso en detalle — Un proceso proporcional a las consecuencias — Aprendizaje  Mejora  Lanzamiento  Fundamentos", "Cadencias — Ritmos anidados dentro de un trimestre — 2–3 días, o continuo", "Reglas que hacen funcionar los tipos — Cinco reglas mantienen los tipos de compromiso honestos — El código siempre se puede lanzar", "Empezar por el problema completo — Dividir el trabajo solo cuando dividir ayuda — Un Brief de Ejecución normalmente cubre una funcionalidad completa, o una parte coherente de ella, para que el desarrollador y el agente v", "Dar forma de manera continua — Dar forma preliminar. Reponer cada semana. Sin backlog. — La Bolsa de Apuestas", "El Brief de Ejecución — Lo bastante preciso para que un agente lo ejecute sin preguntas de aclaración — 1", "Ejecución y verificación — Las máquinas verifican las líneas; las personas juzgan la intención — PLAN DEL AGENTE Y EJECUCIÓN CONCURRENTE", "La capa de Fundamentos — La arquitectura no es una fase: es un sistema de restricciones que se aplica en cada cambio — Arquitectura como Código", "El Paquete de Contexto (Context Package) — Un agente de programación puede usar el código existente para ver cómo funciona el producto. El Paquete de Contexto le dice qué quiere cambiar el equipo, por qué importa y qué r", "El Paquete de Contexto — Un punto de entrada, tres grupos: Dar forma, Construir, Retroalimentación — Visión General de Contexto: el punto de entrada, con la dirección actual, el estado, los responsables, la fecha de la ú", "Mantener vivo el paquete — Propiedad y cinco reglas de almacenamiento — Enlazar en lugar de duplicar", "Foros de decisión — ¿Decidir ahora o en un foro? — En cuanto surge", "Los foros — Las reuniones pasan del estado a las decisiones — Discusión de Roadmap", "Qué cambia para los líderes de producto — De funcionalidades y velocidad a apuestas y evidencia — HOY, POR LO GENERAL", "Parte 03 — Cómo la IA cambia Agile — ‹›", "Cada método ágil se construyó en torno al tiempo de desarrollo — Discrepan en mucho, pero comparten una premisa — Scrum", "Dónde está el criterio — La IA acelera el trabajo entre los juicios, no los juicios en sí — Construir, ahora acelerado por la IA", "La restricción se movió — Acelera un paso y el cuello de botella se traslada al resto — PASO 1", "El ciclo de vida que inspiró el método — La misma funcionalidad, entregada dos veces: 23 días vs. 13 horas — Chart", "Cuatro cambios estructurales — Cómo el ciclo de vida nativo de IA elimina la espera — La intención se vuelve el insumo", "Lo que dice la investigación — Construir más rápido puede crear un flujo más lento — Chart: DORA 2024: por cada 25% más de adopción de IA", "¿Por qué no simplemente agregar IA a los métodos existentes? — Agregar IA a las estructuras existentes da alrededor de un 20%, no diez veces — SEIS COSAS QUE SOLO FUNCIONAN JUNTAS", "Lo que aporta cada fuente — Construido sobre ideas probadas, cambiado donde la IA cambia la premisa — FUENTE", "El argumento central — Entregar más rápido es el mecanismo. Resolver más rápido la incertidumbre que importa es el propósito. — ‹›", "Observación necesaria vs. espera evitable — El equipo observa más tiempo y espera mucho menos — Chart", "Qué significa “10X” — Una ambición medida contra la línea base de cada equipo — EL MECANISMO", "Honestos con la evidencia — Lo que esto afirma y lo que no — Lo que respalda la investigación", "La regla de calificación 10X — En un trimestre completo, un POD califica como 10X cuando… — 1", "Lo que pedimos que el liderazgo respalde — No un despliegue, un piloto ni nuevos roles. Tres principios. — 1", "Gracias… — Hagamos que la velocidad cuente."];
+const src = i => `slides/${String(i + 1).padStart(3, '0')}.webp`;
+const A = document.getElementById('a'), B = document.getElementById('b');
+let cur = 0, front = A, back = B;
+const cache = {};
+function preload(i) { if (i >= 0 && i < N && !cache[i]) { const im = new Image(); im.src = src(i); cache[i] = im; } }
+function show(i, instant) {
+  i = Math.max(0, Math.min(N - 1, i));
+  cur = i;
+  back.src = src(i); back.alt = ALT[i] || `Slide ${i + 1}`;
+  const swap = () => { back.style.opacity = 1; front.style.opacity = 0; [front, back] = [back, front]; };
+  if (instant || back.complete) swap(); else back.onload = () => { back.onload = null; swap(); };
+  document.getElementById('progress').style.width = ((i + 1) / N * 100) + '%';
+  document.getElementById('count').textContent = String(i + 1).padStart(2, '0') + ' / ' + N;
+  document.getElementById('live').textContent = `Diapositiva ${i + 1} de ${N}: ${ALT[i] || ''}`;
+  history.replaceState(null, '', '#' + (i + 1));
+  [i + 1, i + 2, i - 1].forEach(preload);
+}
+const next = () => cur < N - 1 && show(cur + 1), prev = () => cur > 0 && show(cur - 1);
+function toggleFullscreen() { if (!document.fullscreenElement) document.documentElement.requestFullscreen?.(); else document.exitFullscreen?.(); }
+document.addEventListener('keydown', e => {
+  if (['ArrowRight', ' ', 'Enter', 'PageDown'].includes(e.key)) { e.preventDefault(); next(); }
+  else if (['ArrowLeft', 'PageUp'].includes(e.key)) { e.preventDefault(); prev(); }
+  else if (e.key === 'Home') show(0); else if (e.key === 'End') show(N - 1);
+  else if (e.key === 'f' || e.key === 'F') toggleFullscreen();
+  else if (e.key === 'r' || e.key === 'R') show(0);
+});
+const stage = document.getElementById('stage');
+stage.addEventListener('click', e => { (e.clientX / innerWidth) > 0.5 ? next() : prev(); });
+let tx = 0, ty = 0;
+stage.addEventListener('touchstart', e => { tx = e.touches[0].clientX; ty = e.touches[0].clientY; }, { passive: true });
+stage.addEventListener('touchend', e => { const dx = tx - e.changedTouches[0].clientX, dy = ty - e.changedTouches[0].clientY; if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) dx > 0 ? next() : prev(); });
+setTimeout(() => document.getElementById('bar').style.opacity = 0.55, 6000);
+const h = parseInt(location.hash.slice(1), 10);
+show(isNaN(h) ? 0 : h - 1, true);
+</script>
+</body>
+</html>
