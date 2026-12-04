@@ -9,3 +9,9 @@
 - New decks follow the Finably brand: Raleway, the finably logo (vector), purple #BA00FF / blue #0A50FF with the
   after-style vivid accents (amber #FFB23F, orange #FF6B2C), dark/light alternation.
 - Each new deck lives in its own `series-XX/` folder, and the hub (`index.html`, `SERIES` array) gets a card for it.
+
+## 10X Agile has two versions — keep both live
+- Long version: Series 02 (`series-02/`, master `masters/series-02/10X-Agile-finably_V3.pptx`, 99 slides).
+- Short version: Series 03 "10X Agile — Introduction" (`series-03/`, master `masters/series-03/10X-Agile-Introduction.pptx`,
+  54 visible slides; hidden slides stay in the master but are not shown on the web).
+- Publishing or updating one must never remove, overwrite or replace the other.
